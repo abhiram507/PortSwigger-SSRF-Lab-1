@@ -146,7 +146,7 @@ Figure 1: Admin interface retrieved by changing stockApi to http://localhost/adm
 Figure 2: Successful deletion of user 'carlos' via internal endpoint.
 
 
-![Lab Solved Congratulations]()
+![Lab Solved Congratulations](https://github.com/abhiram507/PortSwigger-SSRF-Lab-1/blob/e07d42d2e06d57f1991a7b81f5c040ebd35790e9/PortSwigger%20SSRF%20Lab%201%20Lab%20Completed.png)
 
 Figure 3: PortSwigger Academy confirmation – "Congratulations, you solved the lab!"
 
