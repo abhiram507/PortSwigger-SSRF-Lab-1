@@ -141,7 +141,7 @@ Proof of Exploitation:
 Figure 1: Admin interface retrieved by changing stockApi to http://localhost/admin.
 
 
-![Proof of Successful SSRF Exploitation]()
+![Proof of Successful SSRF Exploitation](https://github.com/abhiram507/PortSwigger-SSRF-Lab-1/blob/52ca79a134c18cd343a3b531b5aa15b26b828480/PortSwigger%20SSRF%20Lab%201%20success.png)
 
 Figure 2: Successful deletion of user 'carlos' via internal endpoint.
 
