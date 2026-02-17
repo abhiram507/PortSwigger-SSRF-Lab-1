@@ -136,7 +136,7 @@ Proof of Exploitation:
 
 
 
-![Proof of SSRF Error]()
+![Proof of SSRF Error](https://github.com/abhiram507/PortSwigger-SSRF-Lab-1/blob/db2e21b2200df6b5ca9627f3f6dffd2272048b44/PortSwigger-SSRF-Lab-1%20Error.png)
 
 Figure 1: Admin interface retrieved by changing stockApi to http://localhost/admin.
 
